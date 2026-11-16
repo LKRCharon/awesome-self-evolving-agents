@@ -1,5 +1,156 @@
 [
   {
+    "id": "2611.15885v1",
+    "title": "Reward-Driven Collider Physics Challenges for Self-Improving Agentic AI via Reinforcement Learning",
+    "summary": "Recent advances in agentic AI have demonstrated the potential to automate complex high-energy physics (HEP) workflows. We focus on the regime of HEP tasks where frontier models still struggle to provide correct and complete solutions, and introduce an open-ended optimization task format with continuous, automatically evaluated rewards. Unlike conventional benchmarks focused on task completion, these tasks target reinforcement learning (RL) environments to generate agentic improvement on state- of-the-art HEP challenges. We benchmark frontier reasoning models on several HEP tasks and demonstrate an initial proof of concept in which a small language model improves through RL using automated feedback without human intervention. By connecting challenging HEP problems with verifiable scientific rewards and RL, we aim to advance agentic AI from reproducing established workflows to autonomously discovering better scientific solutions, paving the way toward self-improving scientific agents.",
+    "published": "2026-11-11T19:00:41Z",
+    "updated": "2026-11-11T19:00:41Z",
+    "authors": [
+      "Alexander Yue",
+      "Qibin Liu",
+      "Julia Gonski"
+    ],
+    "source": "https://arxiv.org/abs/2611.15885v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-11-16"
+  },
+  {
+    "id": "2611.15700v1",
+    "title": "AskALCF: A Self-Improving Agentic System for Intelligent HPC User Support",
+    "summary": "AI-based question-answering systems are increasingly used for user support, including at high-performance computing (HPC) facilities. However, existing systems lack a systematic, deployment-oriented approach for evaluating final-answer quality and attributing failures to specific components. They also remain largely static after deployment, apart from periodic knowledge-base updates. We present AskALCF, an agentic log-analysis and improvement pipeline for HPC user support. AskALCF evaluates production interactions at a fine-grained level, identifies whether failures arise from missing knowledge, retrieval, prompting, model behavior, or tool execution, and routes each failure to an actionable repair. Its diagnostic core combines answer-quality assessment with a two-scope sufficiency test that distinguishes information missing from the documentation corpus from information present but not retrieved. We further introduce a controlled harness-training process that uses expert references, null edits, and explicit ship, revert, or decline decisions to improve the diagnostic pipeline reliably. Across 2,174 support turns, AskALCF reduced unattributable failures from 41.4% to 14.2%, while harness training improved expert agreement from 108/150 to 123/150 turns. These results demonstrate a governed form of self-evolution in which production evidence drives targeted system improvements. By turning production interactions into fine-grained diagnoses and actionable repairs, AskALCF provides a systematic foundation for continuously improving deployed AI support systems beyond knowledge-base updates alone.",
+    "published": "2026-11-11T16:38:54Z",
+    "updated": "2026-11-11T16:38:54Z",
+    "authors": [
+      "Jingyan Jiang",
+      "Akhilesh Bondapalli",
+      "Krishna Rauniyar",
+      "Murat Keceli",
+      "Yasaman Ghadar",
+      "Haritha Siddabathuni Som",
+      "Venkatram Vishwanath",
+      "Michael E. Papka",
+      "Rong Ge",
+      "Huihuo Zheng"
+    ],
+    "source": "https://arxiv.org/abs/2611.15700v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-11-16"
+  },
+  {
+    "id": "2611.15006v1",
+    "title": "EvoX: Rethinking the Agent Harness as a Runtime Policy",
+    "summary": "Large language model (LLM) agents increasingly interact with tools and environments, yet plausible model decisions do not always translate into successful execution due to tool-call mismatches, interrupted workflows, and unsupported completion claims. We present EvoX, a Rust-based, multi-model agent runtime guided by The Second Policy, which views the harness as an Operational Policy complementing the foundation model's Semantic Policy. EvoX combines model-facing guidance with deterministic runtime control through three complementary mechanisms: Action Realization, Execution Continuity, and Outcome Grounding. To evaluate harnesses without suppressing their native behaviors, we introduce Contrast, a controlled and auditable framework integrating explicit fairness constraints, provider-bound request verification, and evidence-based adjudication. Across five benchmarks, six foundation models, and six agent harnesses, EvoX achieves the highest numerical success rate of 56.2% over 691 common task--model pairs, exceeding the average of the other five harnesses by approximately 3.0 percentage points. Its larger advantages on GLM-5.3 (+10.7 points) and Kimi K3 (+7.9 points) highlight the model-dependent effectiveness of harness design and the potential for cross-provider adaptability. Achieved without memory, evolution, or extensions, these results establish EvoX as a competitive multi-model agent runtime and underscore the importance of harness-level operational control in realizing foundation-model capabilities.",
+    "published": "2026-11-11T04:05:54Z",
+    "updated": "2026-11-11T04:05:54Z",
+    "authors": [
+      "Haoyang Zhang",
+      "Qumeng Sun",
+      "Xiao Zhang",
+      "Xiang Liu",
+      "Zhidong Fan",
+      "Junjie Wang"
+    ],
+    "source": "https://arxiv.org/abs/2611.15006v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-11-16"
+  },
+  {
+    "id": "2611.14949v1",
+    "title": "RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving",
+    "summary": "Identifying and solving partial differential equations (PDEs) from sampled solution data often requires substantial expert effort in equation discovery, coefficient estimation, and numerical solver configuration, especially under noise and distribution shifts. Can large language model (LLM) agents automate this workflow accurately and efficiently? To investigate this question, we introduce \\bench{}, a benchmark of 1,001 cases spanning 42 equation templates, including both classical and fractional PDEs. It provides three evaluation settings: Full evaluates performance on noise-free solution data; Noisy tests robustness to Gaussian noise with an RMS equal to 50\\% of the clean-signal RMS; and Hard-OOD tests challenging out-of-distribution generalization to unseen equation templates and shifted coefficient ranges. We further introduce RSI-PDE, a recursively self-improving agent harness that shortlists candidate equations by residual loss, uses relative $L^2$ feedback to refine coefficients and numerical solvers, and applies a validation gate to policy and memory updates. We compare RSI-PDE with single-run baselines and native agent harnesses (Claude Code or Codex) across four frontier models. Across the three settings, RSI-PDE improves the pass rate averaged across the four models by 106.5--181.9\\% relative to single-run baselines and by 3.0--19.6\\% relative to native harnesses, while reducing total recorded model calls by 46.9\\% across the 12 model--setting pairs. These results highlight the potential of validated recursive self-improvement in LLM agents to advance scientific computing.",
+    "published": "2026-11-11T02:55:14Z",
+    "updated": "2026-11-11T02:55:14Z",
+    "authors": [
+      "Binghang Lu",
+      "Lang Cao",
+      "Changhong Mou",
+      "Yige Sun",
+      "Cindy Xiangrui Kong",
+      "Zheyuan Deng",
+      "Tian Yuan",
+      "Bing Hu",
+      "Runyu Zhang",
+      "Na Lu",
+      "Guang Lin"
+    ],
+    "source": "https://arxiv.org/abs/2611.14949v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-11-16"
+  },
+  {
+    "id": "2611.13713v1",
+    "title": "Toward Autonomous RTL and Synthesis Optimization: Benchmarking and Self-Improving Agents",
+    "summary": "Recent advances in large language models (LLMs) and autonomous agents are creating new opportunities for hardware design optimization. This paper examines three connected directions toward autonomous RTL and synthesis optimization: (1) Realistic benchmarking. We discuss reference-based and open-ended RTL optimization benchmarks that evaluate optimization opportunities under realistic EDA workflows. (2) Tool-grounded RTL optimization. We present Dr. RTL, a multi-agent framework that automates critical-path analysis, RTL rewriting, and implementation-level evaluation, while continuously improving through reusable optimization skills. Evaluated on 20 real-world RTL designs, Dr.~RTL achieves average WNS/TNS improvements of 21\\%/17\\% with a 6\\% area reduction over commercial synthesis. (3) Design-specific synthesis optimization. We explore agent-driven synthesis script tuning and the discovery of executable synthesis algorithms across intermediate representations, technology-independent optimization, and technology mapping. Finally, we envision AI-native design automation that jointly explores architectural, RTL, and EDA algorithm design spaces, guided by verification constraints and implementation feedback.",
+    "published": "2026-11-10T08:07:31Z",
+    "updated": "2026-11-10T08:07:31Z",
+    "authors": [
+      "Wenji Fang",
+      "Yao Lu",
+      "Jinghua Wang",
+      "Zhiyao Xie"
+    ],
+    "source": "https://arxiv.org/abs/2611.13713v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-11-16"
+  },
+  {
+    "id": "2611.10748v1",
+    "title": "REINS: A Self-Evolving Agent Harness for Real-Time Trajectory Planning",
+    "summary": "Agent harnesses -- runtime scaffolds that wrap an LLM's reasoning loop with tool dispatch, verification, and persistent memory -- have become the standard substrate for deploying LLMs as autonomous agents, as demonstrated by Claude Code and Codex in software engineering. In trajectory planning, however, this paradigm has not taken hold: existing LLM-based trajectory planning methods either keep the LLM in the decision loop, exceeding the millisecond-level control budget, or offload it to offline rules or training-time supervision -- leaving the runtime planner non-evolving. Intermediate hybrids still lack the verification-and-consolidation loop that makes harnesses reliable. We ask: what runtime harness would let an LLM planner meet real-time constraints while self-evolving into a deployable one? We propose REINS, a harness built on three LLM-planner couplings: LLM outputs are (i) grounded to a learned variable-level dynamics model, (ii) verified via calibrated predicates and forward rollout, and (iii) consolidated into an indexed rule memory that serves future scenes in O(log n) without re-invoking the LLM. The harness closes a self-evolution loop: familiar scenes resolve by memory lookup; novel scenes invoke the LLM, whose verified outputs enrich the memory. Without modifying LLM weights, REINS attains 98%+ compliance, nearly 50% collision reduction, and 1.9-4.6 ms latency on simulated and real-world benchmarks at the tactical decision layer, with LLM invocation rate monotonically declining as memory matures. Code: https://github.com/ZhihongCui/REINS",
+    "published": "2026-11-07T14:11:16Z",
+    "updated": "2026-11-07T14:11:16Z",
+    "authors": [
+      "Zhihong Cui",
+      "Hengyu Liu",
+      "Haoran Tang",
+      "Shijun Liu",
+      "Amir Taherkordi",
+      "Tor Skeie"
+    ],
+    "source": "https://arxiv.org/abs/2611.10748v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-11-16"
+  },
+  {
+    "id": "2611.10439v1",
+    "title": "Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction",
+    "summary": "Self-evolving agents improve their own skills, memory, and harness code from experience without retraining the base LLM, and group-evolving agents go further by sharing these lessons across agents. Yet most such systems overlook that sharing across users and heterogeneous agents requires deciding who can benefit from each lesson and what information must remain private. We present MixUA, a memory system that distills independent user-agent trajectories into lessons and assigns each lesson to a user-agent pair, user, agent, or global scope according to whom it benefits and what it may disclose. For evaluation, we introduce CrossLearnBench, a mixed-user-agent benchmark that pairs established agent tasks with user preferences and privacy probes that test whether private facts leak into memory other users can read. With five users and seven agents, MixUA raises pass rates by up to 16 points over no memory and 5 over a single global memory, even on tasks previously tried only by other users on other agents. It retains up to 90% of previously stated preferences, and at most 0.02% of privacy probes find a planted private fact in a forbidden scope. We hope MixUA offers a scalable path toward a global system where users and agents co-evolve.",
+    "published": "2026-11-07T03:35:51Z",
+    "updated": "2026-11-07T03:35:51Z",
+    "authors": [
+      "Yunzhe Wang",
+      "Mesut Erhan Unal",
+      "Sheng Zhang",
+      "Shabnam Ghadar",
+      "Peng Tang"
+    ],
+    "source": "https://arxiv.org/abs/2611.10439v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-11-16"
+  },
+  {
+    "id": "2611.10382v1",
+    "title": "From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory",
+    "summary": "LLM agents have made impressive progress in coding and mathematical reasoning, motivating growing interest in learning from long-horizon interaction. Memory supports this process, but plausible lessons can be redundant or reinforce inappropriate actions. Can a memory's source decision provide a practical test for whether to retain it? We localize consequential trajectory steps, extract candidate memories, and replay each source decision with and without its candidate under the same context. This reveals two properties: most candidates barely shift the probed distribution, and both successful and failed source actions can be reinforced or suppressed. These observations motivate Anchor, which tests shift magnitude and source-role alignment before retention. Admitted memories guide later trajectories, enabling experience-driven improvement under a frozen policy. On held-out ALFWorld and WebShop tasks, Anchor improves success rate and mean score by up to 19.9% and 17.2%, respectively, relative to the strongest baseline for each backbone. With Qwen3.5-27B, it retains 41% fewer ALFWorld cards than unfiltered retention and outperforms all four WebShop cost-comparison baselines while using fewer tokens.",
+    "published": "2026-11-07T01:37:42Z",
+    "updated": "2026-11-07T01:37:42Z",
+    "authors": [
+      "Xinxiang Yin",
+      "Xinglang Zhang",
+      "Haodong Chen",
+      "Zhiqing Cui",
+      "Weidong Tang",
+      "Yuxuan Wang",
+      "Junrui Wang",
+      "Jingyi Zhang",
+      "Jianfeng Zhang",
+      "Jian Qian"
+    ],
+    "source": "https://arxiv.org/abs/2611.10382v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-11-16"
+  },
+  {
     "id": "2611.08318v1",
     "title": "Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement",
     "summary": "Self-improving embodied agents are increasingly being developed and compared on robot simulation benchmarks. Several recent works expose the benchmark's success criteria to the learning agent, a practice we call Criteria Exposure (CE). These criteria, originally written to verify policies trained by imitation learning, often demand more than the corresponding language instructions, so a score from such a verifier may not faithfully reflect whether the instructed task was completed, especially for robot-control programs written by an agent. As embodied coding agents report ever higher benchmark scores, a natural question arises: when a coding agent is exposed to the benchmark's criteria, does it generate code that better performs the instructed task, or code that simply overfits to the verification criteria? We conduct controlled experiments with a self-improving agent with and without CE, and find that with CE the agent quickly produces code with a higher success rate under the given criteria, but this advantage disappears when the criteria are changed slightly without departing from the original instructions. More importantly, the skills the agent develops under CE transfer poorly across tasks. We further propose instruction-faithful criteria and show that they better reflect the performance of agent-generated programs.",
@@ -22,7 +173,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.08318v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.07624v1",
@@ -50,7 +201,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.07624v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.07595v1",
@@ -68,7 +219,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.07595v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.06603v1",
@@ -84,7 +235,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.06603v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.05636v1",
@@ -107,7 +258,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.05636v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.05313v1",
@@ -131,7 +282,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.05313v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.04952v1",
@@ -152,7 +303,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.04952v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.04003v1",
@@ -171,7 +322,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.04003v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.03219v1",
@@ -186,7 +337,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.03219v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.02797v1",
@@ -207,7 +358,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.02797v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.01977v1",
@@ -225,7 +376,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.01977v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.01840v1",
@@ -244,7 +395,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.01840v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.01834v1",
@@ -270,7 +421,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.01834v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.01747v1",
@@ -288,7 +439,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.01747v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2611.01415v1",
@@ -306,7 +457,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.01415v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.41210v1",
@@ -328,7 +479,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.41210v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.40901v1",
@@ -350,7 +501,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.40901v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.40758v1",
@@ -368,7 +519,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.40758v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.39508v1",
@@ -389,7 +540,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.39508v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.39417v1",
@@ -407,7 +558,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.39417v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.39352v1",
@@ -422,7 +573,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.39352v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.38392v1",
@@ -437,7 +588,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.38392v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.37905v1",
@@ -454,7 +605,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.37905v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.37651v1",
@@ -477,7 +628,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.37651v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.36826v1",
@@ -499,7 +650,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.36826v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.35616v1",
@@ -524,7 +675,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.35616v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.35089v1",
@@ -541,7 +692,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.35089v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.34938v1",
@@ -555,7 +706,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.34938v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.34043v1",
@@ -571,7 +722,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.34043v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.33684v1",
@@ -603,7 +754,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.33684v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.33465v2",
@@ -621,6 +772,26 @@
     "source": "https://arxiv.org/abs/2610.33465v2",
     "review_status": "unreviewed",
     "discovered_on": "2026-11-09"
+  },
+  {
+    "id": "2610.33465v3",
+    "title": "LegoSR: A Unified Framework for Self-improving Agent-Guided Scientific Discovery",
+    "summary": "Discovering equations from data provides governing laws, constitutive relations and closure models for scientific understanding and prediction. Yet a method that succeeds on one system may fail on another or on noisy data, so discovery depends on expert trial and error. Unsuccessful searches can still reveal useful parts of an equation, but these clues must be recognized and combined. We present LegoSR, a unified framework for agent-guided equation discovery built on composable discovery and cumulative experience. Seven complementary equation discovery methods and shared computational modules form reusable building blocks, connected through a common equation representation. Researchers can launch discovery with one command and guide it with partially known equations. LegoSR Agent selects methods, revises searches using feedback and combines partial findings into new hypotheses. Its Experience Library consolidates graded outcomes into lessons that guide later tasks across equation families. Evaluation covers 134 algebraic regression problems, 40 ordinary differential equation targets and 17 partial differential equation problems at several noise levels, together with three case studies. On noisy differential equation benchmarks, LegoSR Agent nearly matches the recovery coverage of seven expert-tuned methods combined and exceeds a generic agent with the same model, tools and budget by up to 29.4 percentage points, with 51-61% shorter median wall-clock time.",
+    "published": "2026-10-24T05:36:55Z",
+    "updated": "2026-11-08T15:11:50Z",
+    "authors": [
+      "Hao Mao",
+      "Xu T. Liu",
+      "Hao Xu",
+      "Peng Zhao",
+      "Qian Li",
+      "Dongxiao Zhang",
+      "Jinyue Yan",
+      "Yuntian Chen"
+    ],
+    "source": "https://arxiv.org/abs/2610.33465v3",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.33106v1",
@@ -648,7 +819,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.33106v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.31034v1",
@@ -671,7 +842,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.31034v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.30042v1",
@@ -689,7 +860,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.30042v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.30017v1",
@@ -704,7 +875,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.30017v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.29005v1",
@@ -721,7 +892,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.29005v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.28945v1",
@@ -737,7 +908,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.28945v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.28815v1",
@@ -754,7 +925,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.28815v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.28380v1",
@@ -778,7 +949,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.28380v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.28282v1",
@@ -797,7 +968,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.28282v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.27495v1",
@@ -817,7 +988,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.27495v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.27435v1",
@@ -838,7 +1009,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.27435v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.26453v2",
@@ -854,7 +1025,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.26453v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.25858v1",
@@ -873,7 +1044,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.25858v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.25012v1",
@@ -892,7 +1063,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.25012v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.24944v1",
@@ -923,7 +1094,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.24944v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.33046v1",
@@ -940,7 +1111,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.33046v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.23791v1",
@@ -975,7 +1146,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.23791v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.23599v1",
@@ -996,7 +1167,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.23599v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.23574v1",
@@ -1015,7 +1186,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.23574v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.23470v1",
@@ -1045,7 +1216,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.23470v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.23098v1",
@@ -1067,7 +1238,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.23098v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.22984v1",
@@ -1087,7 +1258,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.22984v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.22466v1",
@@ -1107,7 +1278,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.22466v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.21887v1",
@@ -1123,7 +1294,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.21887v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.21458v1",
@@ -1140,7 +1311,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.21458v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.20845v1",
@@ -1160,7 +1331,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.20845v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.20809v1",
@@ -1181,7 +1352,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.20809v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.20312v1",
@@ -1202,7 +1373,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.20312v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.19830v1",
@@ -1220,7 +1391,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.19830v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.19725v2",
@@ -1239,7 +1410,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.19725v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.19591v1",
@@ -1256,7 +1427,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.19591v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.19396v1",
@@ -1294,7 +1465,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.18813v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.18792v1",
@@ -1335,7 +1506,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.17609v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.33029v1",
@@ -1407,7 +1578,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.15389v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.15244v1",
@@ -1444,7 +1615,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.15150v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.15055v1",
@@ -1542,7 +1713,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.14495v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.14216v1",
@@ -1555,7 +1726,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.14216v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.14118v1",
@@ -1630,7 +1801,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.13025v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.13021v1",
@@ -1668,7 +1839,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.12086v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2610.11552v1",
@@ -2872,7 +3043,7 @@
     ],
     "source": "https://arxiv.org/abs/2609.21423v5",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2609.19759v2",
@@ -2989,7 +3160,7 @@
     ],
     "source": "https://arxiv.org/abs/2609.11911v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2609.11682v1",
@@ -3868,7 +4039,7 @@
     ],
     "source": "https://arxiv.org/abs/2608.11654v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2608.11079v1",
@@ -4181,7 +4352,7 @@
     ],
     "source": "https://arxiv.org/abs/2608.07622v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2608.06144v1",
@@ -5379,7 +5550,7 @@
     ],
     "source": "https://arxiv.org/abs/2607.05155v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2607.11913v1",
@@ -6160,7 +6331,7 @@
     ],
     "source": "https://arxiv.org/abs/2606.07603v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2605.29341v2",
@@ -6545,7 +6716,7 @@
     ],
     "source": "https://arxiv.org/abs/2604.07645v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2604.04247v1",
@@ -6671,7 +6842,7 @@
     ],
     "source": "https://arxiv.org/abs/2602.04248v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2511.06449v2",
@@ -6693,7 +6864,7 @@
     ],
     "source": "https://arxiv.org/abs/2511.06449v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "2410.13266v1",
@@ -6708,7 +6879,7 @@
     ],
     "source": "https://arxiv.org/abs/2410.13266v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   },
   {
     "id": "1806.03112v2",
@@ -6724,6 +6895,6 @@
     ],
     "source": "https://arxiv.org/abs/1806.03112v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-09"
+    "discovered_on": "2026-11-16"
   }
 ]
