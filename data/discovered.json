@@ -1,5 +1,268 @@
 [
   {
+    "id": "2612.06167v1",
+    "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+    "summary": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering behind their successors, measuring the strength of this feedback becomes increasingly important. Attempting to detect RSI by looking for accelerating benchmark performance can be misleading - benchmark improvements do not necessarily isolate changes in a system's ability to produce further improvements. We distinguish two roles of a self-improving agent: the editor making a modification and the target being modified. By comparing initial and self-modified agents as editors of the same targets, we can quantify a model's capability to recursively self-improve. We apply our evaluation method to the self-modification of agent harnesses across five models and three benchmarks. Our results show that self-modification improves validation task performance across all models, but evolved editors do not consistently produce better edits than their initial counterparts, even with explicit selection for editor advantage. They do, however, generate fewer tokens per edit. We revisit apparently conflicting evidence from prior work and find that a simple prompt change substantially narrows the reported advantage of evolved editors. By isolating changes in improving ability, our methodology can inform efforts to understand and steer recursive self-improvement.",
+    "published": "2026-12-03T17:55:15Z",
+    "updated": "2026-12-03T17:55:15Z",
+    "authors": [
+      "Anja Surina",
+      "Thomas Foster",
+      "Louis Kirsch",
+      "Edward Hughes"
+    ],
+    "source": "https://arxiv.org/abs/2612.06167v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2612.06385v1",
+    "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+    "summary": "In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy changes by the fraction of inputs on which an admissible edit can change a decision. Of 24 simulated episodes, 19 had a uniquely identifiable target. A symbolic decision tree recovered the target in all identifiable episodes using 54 labels in total. A local language model succeeded in 13 episodes using 59 labels. In an offline reimbursement replay on 4,324 international test prefixes, the policy revised using six targeted labels corrected ten false negatives for Request Payment as the next activity. A source-only shortest-prefix rule matched the active predictions on the international test set. Active revision preserved all 9,576 domestic test predictions. Across six further tasks from loan and service-ticket logs, active selection improved on passive sampling by 3.99 and 0.33 percentage points on two ticket tasks. The 95% interval for the smaller gain included zero. An earlier-period selector matched both active accuracies. On the larger gain, random sampling among disagreement cases accounted for 207 of the 288 additional correct predictions over passive sampling. The loan mask fixed 99.84% of test predictions, and none changed under active revision. Together, the simulations and offline replays separate the benefits of choosing diagnostic cases from the effects of protection and the availability of earlier labels.",
+    "published": "2026-12-03T16:20:31Z",
+    "updated": "2026-12-03T16:20:31Z",
+    "authors": [
+      "Muralidhar Kurni",
+      "Ramesh Krishnamaneni"
+    ],
+    "source": "https://arxiv.org/abs/2612.06385v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2612.05647v1",
+    "title": "Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation",
+    "summary": "Agentic reasoning segmentation enables vision-language models (VLMs) to interact with segmentation tools through spatial prompts and iterative feedback. In such systems, segmentation failures can arise at multiple stages, including target localization, prompt generation, mask prediction, and candidate selection. However, existing approaches often optimize agent tool-use strategies or segmentation models in isolation, overlooking how changes in one component affect the other. The agent determines the prompts received by the tool, while the tool's outputs influence the agent's subsequent decisions. We propose Seg-RSI, a recursive Harness-Tool Co-Evolution framework that jointly improves an executable agent harness and a trainable segmentation tool while keeping the underlying VLM frozen. Specifically, Experience-Guided Harness Evolution diagnoses interaction failures from execution trajectories and revises the executable harness to improve the agent's tool-use behavior, while Agent-Conditioned Tool Evolution optimizes the segmentation tool using prompts generated by the evolved agent and ground-truth supervision. The updated system then generates new execution experience to guide the next round of evolution. Evolved on ReasonSeg, Seg-RSI achieves average gains of 4.77 percentage points in cIoU and 2.19 in gIoU across four reasoning segmentation benchmarks, improving both metrics on all four. Further evaluations show promising generalization to medical out-of-distribution benchmarks.",
+    "published": "2026-12-03T13:09:17Z",
+    "updated": "2026-12-03T13:09:17Z",
+    "authors": [
+      "Xingyu Qian",
+      "Jiayang Xu",
+      "Yuelin Zhang",
+      "Songyou Li",
+      "Yufei Li",
+      "Jiacheng Cen",
+      "Dan Shen",
+      "Wenbing Huang"
+    ],
+    "source": "https://arxiv.org/abs/2612.05647v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2612.02376v2",
+    "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+    "summary": "Recent advances in AI have enabled a new class of self-evolving agents capable of taking in multimodal inputs and feedback for continuous self-adaptation. However, studies have shown that they do not always evolve as intended, resulting in a deterioration of agent's trustworthiness, which is called misevolution. To date, there is no successful method that detects and prevents misevolution. Further, the extent of misevolution in multimodal agents remains unexplored across different trustworthiness aspects, such as safety, robustness, fairness, privacy, and truthfulness. We address this gap by introducing uncertainty and intent alignment as internal and behavioral anomaly measures that can detect misevolution and by analyzing their effectiveness across several dimensions of trustworthiness. Using this analysis, we propose, ADAPT, an intent-based, uncertainty-aware, trajectory-based framework which reduced misevolution by up to 65 percentage points across four evolutionary pathways (model, tool, workflow and memory). Across all settings, ADAPT outperforms the baseline mitigation across almost all four evolutionary pathways and both modalities, and in several settings even surpasses the trustworthiness of the unevolved base agent, showing that the ADAPT framework can do more than undo misevolution. Our findings reveal critical factors affecting agent evolution. (i) Visual cues provide contextual grounding that can partially mitigate misevolution, but may still be overridden by memory-driven language priors, and (ii) ADAPT interventions are more effective when conveyed through natural-language instructions rather than numerical signals. Code, trained models, and the project page are available on https://github.com/ADAPT-sea/self-evolve-safely , https://hf.co/collections/ADAPT-sea/self-evolve-safely , and https://adapt-sea.github.io/self-evolve-safely-page/ .",
+    "published": "2026-12-01T18:28:10Z",
+    "updated": "2026-12-02T13:00:00Z",
+    "authors": [
+      "Tarık Ege Bilsel",
+      "Ekin Şahin",
+      "Ender Enes Tan",
+      "Ece Elcin Oztekin",
+      "Paul Pu Liang",
+      "Sinan Kalkan",
+      "Jiaee Cheong"
+    ],
+    "source": "https://arxiv.org/abs/2612.02376v2",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2612.01870v1",
+    "title": "ReBranch: Self-Evolving Agents through Retrospective Branching",
+    "summary": "Failed interactions can reveal evidence for revisiting earlier decisions, yet a terminal reward does not specify where to intervene or what action to try. We introduce ReBranch, which turns the agent's failures into revision tasks: given a completed history, the policy proposes a revision position and a replacement action. Retrospective branching evaluates each proposal through independent execution using the original task reward. Direct trajectories and revision proposals jointly train one policy; branch rewards update proposal tokens, with evaluation continuations excluded from revision loss. The updated policy collects fresh experience and supplies new failures, forming an online self-evolution loop without additional correction annotations during RL. Across WebShop, ALFWorld, and ScienceWorld, ReBranch with Qwen3-4B achieves average success rates of 78.1% under direct execution and 88.3% with one revision, exceeding GRPO by 1.7 and 8.7 percentage points, respectively. The larger advantage appears with revision, which reaches 90.6% success on WebShop and 74.3% on ScienceWorld. On 200 fixed failures, controlled interventions show that concrete replacement actions improve recovery beyond rerunning execution at the same positions. Online feedback analysis shows additional reward contrasts from failed experience; fixed-pool analysis identifies repeatable recoveries, persistent failures, and score regressions.",
+    "published": "2026-12-01T14:13:27Z",
+    "updated": "2026-12-01T14:13:27Z",
+    "authors": [
+      "Jie Deng",
+      "Dan Liu",
+      "Libo Zhang"
+    ],
+    "source": "https://arxiv.org/abs/2612.01870v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2612.00500v1",
+    "title": "Policy-Drift-Aware Cognitive Scheduling of Self-Improving Agents for Shared Wi-Fi Networks",
+    "summary": "Self-improving agents act at the edge and learn in the cloud, so their interaction, experience, and policy traffic share one wireless link. On one 802.11ac access point, each agent beyond the sixth adds less than half of what it learns alone, the learning knee, while 99% of interaction stays on time with ten agents. Existing schedulers order this traffic by arrival, class, or age, fixing in advance a delay cost that differs by up to 5.8x across flows and agent types and changes over training. We price delay by policy drift: a late sample is worth less because the policy has moved on, and the loss is settled when the item misses the loop event that consumes it. We design Demurrage, a cognitive access-point scheduler that perceives slack and loop events, learns this price online, and decides by it what to send and when to push a policy. The price predicts the knee, and the group speedup within 2.7% on average. On a ten-terminal testbed, Demurrage recovers 80% of the learning the link costs, against 62% for the strongest of 12 baselines, and reaches 98% of an offline optimum, at a 95th-percentile interaction latency of 32 ms.",
+    "published": "2026-11-30T22:54:15Z",
+    "updated": "2026-11-30T22:54:15Z",
+    "authors": [
+      "Beining Wu",
+      "Zihao Ding",
+      "Jun Huang"
+    ],
+    "source": "https://arxiv.org/abs/2612.00500v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2611.41879v1",
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as systems in which one or more models operate within an associated agent harness. We then categorize mechanisms for improving agent capabilities by the depth of experience-driven change in these systems, distinguishing within-task adaptation, self-evolution, and recursive self-improvement (RSI). For each level, we review representative methods across visual understanding, generation, computer use, and embodied interaction, examining their sources of experience, targets of change, and underlying mechanisms. Relevant benchmarks and evaluation protocols are also summarized, providing a reference for evaluating visual agents across diverse tasks and settings. To support further research, resources are available at http://visual-agent-survey.github.io",
+    "published": "2026-11-30T18:51:01Z",
+    "updated": "2026-11-30T18:51:01Z",
+    "authors": [
+      "Dong Chen",
+      "Shuai Ge",
+      "Yu Fu",
+      "Xiangyu Ren",
+      "Zhihao Zhang",
+      "Hao Wang",
+      "Changshuo Wang",
+      "Jiayi Ji",
+      "Henghui Ding",
+      "Shuting He"
+    ],
+    "source": "https://arxiv.org/abs/2611.41879v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2611.41757v1",
+    "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+    "summary": "Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks rely on fixed task sets or passive-video judges, which cannot generate new physics-verified tasks or reliably adapt them across incompatible model interfaces--where subtle setup or conversion errors can bias evaluation scores. Meanwhile, prior motion metrics discretize rollouts: action-chunk metrics require explicit action heads and matched control rates, whereas frame judges and 2D tracks cannot recover continuous action trajectories or separate path errors from timing errors. We present WorldOlympiad 2.0, pairing a self-evolving evaluation harness with Continuous Action Evaluation (CAE) on WorldOlympiad's three-track framework. Unlike policy agents that optimize task execution, our harness runs and safeguards the evaluation itself: it synthesizes physics-checked canonical references, adapts them to native rollout interfaces, scores the resulting rollouts, and evolves by turning diagnosed failures into regression-tested updates to its tools, skills, and persistent records under frozen scoring rules. CAE recovers continuous action trajectories directly from RGB videos without action heads or aligned frame rates to score speed-invariant path fidelity and time-aligned velocity-vector fidelity. We evaluate five models on 500 cases each from a pool of 1,100, for 2,500 rollouts in total. LingBot-VA leads the shared dual-arm set, whereas GR00T's simulator-executed rollouts score highly overall yet lowest on CAE--showing that visual ratings can mask severe trajectory errors. Newly collected real-robot demonstrations and rollout videos are included in the supplementary material.",
+    "published": "2026-11-30T17:59:09Z",
+    "updated": "2026-11-30T17:59:09Z",
+    "authors": [
+      "Chengzhi Wang",
+      "Yuke Zhao",
+      "Zanyang Huang",
+      "Zeyu Zhang",
+      "Shiyuan Zhang",
+      "Weijie Wang",
+      "Akide Liu",
+      "Jiasheng Tang",
+      "Yinghao Yu",
+      "Bohan Zhuang"
+    ],
+    "source": "https://arxiv.org/abs/2611.41757v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2611.41288v1",
+    "title": "BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics",
+    "summary": "Objective: To build a traceable multi-agent platform for breast-cancer liquid-biopsy research that supports biomarker discovery, evidence-grounded interpretation, controlled execution, and measured self-improvement of its own workflow. Methods: Biomarker-discovery agents coordinate modality-specific preprocessing, candidate screening, sparse modeling and evidence-based interpretation. A knowledge system combines a large-language-model wiki with keyword, vector and graph retrieval. A harness manages tools, execution state and provenance, and a regularized recursive self-improvement procedure revises the harness through bounded edits and measured retention. Patient-analysis agents link matched molecular and clinical records into research reports for physician review. Results: Three public cohorts comprising 821 samples or individual records were analyzed. Semantic-understanding accuracy of the knowledge system was 92.5%, compared with approximately 66.5% for a conventional knowledge base. In an expanded evaluation, self-improvement raised execution scores by approximately 23%, 41% and 47% on development, held-out and out-of-distribution tasks. The patient-analysis agents produced 78 research reports from three matched-patient cohorts. Conclusions: The platform combines biomarker investigation, source-linked interpretation, traceable execution and measured workflow improvement, and establishes methodological feasibility. Clinical validity is not claimed. Significance: The work shows how agent workflows for biomedical discovery can be made inspectable and improvable without changing the analytical tools or the underlying model.",
+    "published": "2026-11-30T14:34:29Z",
+    "updated": "2026-11-30T14:34:29Z",
+    "authors": [
+      "Sophia Y. Liu",
+      "Xiang Li"
+    ],
+    "source": "https://arxiv.org/abs/2611.41288v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2611.40798v1",
+    "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+    "summary": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent's Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models.",
+    "published": "2026-11-30T09:46:01Z",
+    "updated": "2026-11-30T09:46:01Z",
+    "authors": [
+      "Lian Fu",
+      "Fengbi Lan",
+      "Ruihan Yu",
+      "Kaipeng Zhang",
+      "Zhixiang Wang"
+    ],
+    "source": "https://arxiv.org/abs/2611.40798v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2611.40627v1",
+    "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+    "summary": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations. When an entity has weak support or a question exposes an unresolved reference, the agent revisits relevant views and writes accepted revisions back to the world. Spatial programs then compute answers from the revised records. Across 380 ReVSI scenes, Palimpsest scores 67.2, a gain of 19.9 points over direct video answering with the same model backbone. In a separate test of missing-object recovery, revisions triggered only by other questions improve the score by 7.21 points over the world before recovery. This amounts to 87% of the gain obtained when all questions are allowed to trigger recovery.",
+    "published": "2026-11-30T07:55:22Z",
+    "updated": "2026-11-30T07:55:22Z",
+    "authors": [
+      "Tianjun Gu",
+      "Shao Zeng",
+      "Ruixin Zhang",
+      "Chenghua Gong",
+      "Haoran Li",
+      "Haonan Wang",
+      "Yuan Xie",
+      "Jingyu Gong",
+      "Jingyun Zhang",
+      "Jun Wang",
+      "Rizen Guo",
+      "Lizhuang Ma",
+      "Shouhong Ding",
+      "Xin Tan"
+    ],
+    "source": "https://arxiv.org/abs/2611.40627v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2611.40568v1",
+    "title": "LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics",
+    "summary": "Wetlab robotics is a demanding setting for self-improving agents. Physical experiments take time and consume materials, leaving limited opportunities for trial and error. A wetlab measurement can tell the agent whether a procedure met its target, but not necessarily where it went wrong. We introduce LabApprentice, a wetlab robotics harness in which a coding agent recursively improves at the harness level. Without robot demonstrations, and without changing the model weights, the agent accumulates executable tools, written skills and bench measurements in a skill store that each run extends for the next. Our key insight is to use the laboratory's own instruments, unmodified, as step-level verifiers that confirm or refute a claim the agent records after each experimental step. On a Kinova Gen3 arm, we evaluate five tasks spanning common laboratory operations, including liquid handling, heating, vessel manipulation, and electrical measurement. We rerun each repeated task under a changed target, position or vessel orientation and compare against controls that start from an empty store. The agent measured the liquid that still arrived after a pour had stopped, stored a rule to stop that much earlier, and wrote a potentiostat program during execution. Agent-and-robot time fell by 22-59% from the first to the last run of each repeated task, and single empty-store controls of pouring and splitting took 1.6-3.5x as long as the runs they repeated. The last task, a four-hour hydrogel workflow, combined the programs developed in the earlier tasks. The two resulting gels had conductivities of 0.71 and 1.12 S/m, within the range reported for similar hydrogels, and a gel prepared by hand from the same recipe measured 0.71 S/m. These results show that programs developed through separate physical experiments can be reused and composed to execute a complete wetlab workflow.",
+    "published": "2026-11-30T06:49:21Z",
+    "updated": "2026-11-30T06:49:21Z",
+    "authors": [
+      "Guoyue Xu",
+      "Mengzhao Jia",
+      "Yu Zhou",
+      "Qiang Jiang",
+      "Yangyu Huang",
+      "Renzheng Zhang",
+      "Bryan D. Paulsen",
+      "Yanliang Zhang",
+      "Brett Savoie",
+      "Mengxue Hou",
+      "Meng Jiang",
+      "Tengfei Luo"
+    ],
+    "source": "https://arxiv.org/abs/2611.40568v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2611.39784v1",
+    "title": "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement",
+    "summary": "Foundation agents are increasingly deployed as persistent personal assistants that serve the same user across many sessions, yet their policies typically remain frozen after deployment. Corrections, latent preferences, and effective strategies discovered through interaction remain largely external to the policy: at best logged externally and retrieved reactively or rely on extra inference-time computation, rather than internalized to proactively shape future behavior. We introduce Sleep-Time Training (STT), a modality-agnostic, proactive deployment-time learning paradigm that consolidates daily interaction experience into persistent policy updates before the user returns. However, deployment trajectories collected during active sessions are noisy and rarely successful, leaving standard outcome-based RL with almost no effective learning signal. STT overcomes this critical challenge in two stages: (i) an auxiliary model reconstructs environment-verified demonstrations for supervised fine-tuning, recalibrating action priors toward viable execution paths; (ii) iterative step repair localizes the earliest defective intermediate steps to construct original--repaired trajectory pairs, supplying dense, off-policy contrast for group-relative reinforcement learning. To evaluate continual adaptation across repeated sessions in a controlled stateful testbed, we build STT-Bench, a four-day benchmark comprising 20 multi-day base task families and 20 held-out generalization families under varying levels of preference disclosure. Across three model scales and two architectures, STT significantly outperforms baselines without increasing online inference cost. These gains persist across consecutive sleep cycles and transfer to unseen workflows, opening a new avenue for continual agent learning from deployment experience.",
+    "published": "2026-11-29T15:47:10Z",
+    "updated": "2026-11-29T15:47:10Z",
+    "authors": [
+      "Runze Liu",
+      "Haoran He",
+      "Jiashun Liu",
+      "Yuqian Fu",
+      "Zijie Geng",
+      "Wang You",
+      "Chen Hu",
+      "Daxin Jiang",
+      "Ling Pan"
+    ],
+    "source": "https://arxiv.org/abs/2611.39784v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
+    "id": "2611.39123v1",
+    "title": "Recursively Self-Improving LLM Agents with Causality-Driven Exploration",
+    "summary": "Recursively self-improving LLM agents propose candidates, verify them against a reward, and build on what works. Existing agents assume this reward can be queried repeatedly without consequence. In this paper, we show that this assumption fails in randomized experiments, where the outcomes that verify an agent's proposals are also the evidence it reports: reusing them invalidates the reported confidence intervals, and false positives reach 11% where 5% is expected. To address this, we propose Lock Before Reveal (LBR), a simple rule that fixes the analysis of each batch before its outcomes are revealed. The treatment-effect estimate then provably stays unbiased under any search policy, and in our tests false positives return to the level of an analysis with no search. Building on LBR, we develop a self-improving agent that searches for programs that sharpen the estimate, with exploration driven by a causal reward. Across ten experiments built from real-world databases and twelve LLMs, it preserves valid coverage while using 100% of the observations, reducing confidence interval widths by up to 44% compared to unadjusted estimation.",
+    "published": "2026-11-28T22:05:34Z",
+    "updated": "2026-11-28T22:05:34Z",
+    "authors": [
+      "Langzhou He",
+      "Qitian Wu",
+      "Junhua Liu",
+      "Linjie Xu",
+      "Philip S. Yu",
+      "David Wipf"
+    ],
+    "source": "https://arxiv.org/abs/2611.39123v1",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
     "id": "2611.37168v1",
     "title": "What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement",
     "summary": "Recent advances in Large Language Models (LLMs) have enabled AI systems to evolve beyond conventional question answering toward agents capable of performing complex, long-horizon tasks. Along with this development, agent improvement has expanded from temporal output refinement to persistent updates of models, harnesses, and further to the continuous adaptation of environments and learning conditions. Meanwhile, feedback acquisition, utilization, and evolution have become increasingly automated, enabling agents to guide subsequent improvements. However, sustained improvements in agent capabilities do not necessarily translate into enhanced abilities to generate further improvements. Recursive Self-Improvement extends the improvement to the mechanism responsible for producing subsequent improvements. Nevertheless, achieving reliable RSI remains challenging, particularly in identifying appropriate components for evolution and obtaining valid feedback signals to guide evolutionary updates. Inappropriate evolution targets and feedback sources may lead to ineffective modifications, capability degradation, and error accumulation. To systematically analyze these two challenges for reliable RSI, this survey introduces a two-axis taxonomy comprising \\textbf{What Improves} and \\textbf{Who Drives Improve}, characterizing agent evolution from the complementary perspectives of evolution targets and driving mechanisms. Building on this taxonomy, we organize existing studies into seven interrelated milestones, covering output refinement, foundation model training, agent harness evolution, environment synthesis, feedback automation, agent-environment co-evolution, and recursive self-improvement. Furthermore, we systematically review representative benchmarks, practical applications, and promising research opportunities toward reliable RSI.",
@@ -24,7 +287,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.37168v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.36802v1",
@@ -47,7 +310,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.36802v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.34400v1",
@@ -71,7 +334,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.34400v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.34398v1",
@@ -93,7 +356,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.34398v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.32951v1",
@@ -112,7 +375,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.32951v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.32185v2",
@@ -129,7 +392,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.32185v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.31098v2",
@@ -156,7 +419,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.31098v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.30962v1",
@@ -176,7 +439,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.30962v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.30287v1",
@@ -200,7 +463,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.30287v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.29807v1",
@@ -215,7 +478,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.29807v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.29306v1",
@@ -233,7 +496,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.29306v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.28244v1",
@@ -256,7 +519,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.28244v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.27110v1",
@@ -283,6 +546,30 @@
     "discovered_on": "2026-11-30"
   },
   {
+    "id": "2611.27110v2",
+    "title": "RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution",
+    "summary": "We are interested in developing a continually self-improving remote sensing agentic system. It should identify and address its capability gaps, retaining the resulting improvements to enhance performance on subsequent tasks. However, existing systems typically rely on fixed toolsets and confine their experience accumulation to re-orchestrating predefined capabilities, constraining both capability expansion and the transfer of improvements across tasks. As the infrastructure for agentic systems, the harness manages tools and workflow knowledge as editable, persistent resources outside the base model. These resources can therefore be updated and reused across tasks without additional post-training. Based on these observations, we propose RemoteEvolver, an external harness for remote sensing agents that drives tool and workflow evolution through execution feedback. With the base model parameters fixed, RemoteEvolver acquires missing specialized tools on demand and distills verified successful execution experience from individual tasks into agent skills that can be reused across tasks. The acquired tools and accumulated skills jointly support planning and execution on subsequent tasks. Experiments on Earth-Bench and OpenEarthAgent-Bench show that RemoteEvolver achieves average accuracy gains of 8.18 and 23.86 percentage points over its initial state when tools are fully available and partially missing. Under the same settings, it also outperforms the state-of-the-art methods by an average of 6.77 and 17.10 percentage points, respectively. The code is publicly available at https://github.com/XuShengXianggg/RemoteEvolver.",
+    "published": "2026-11-20T04:33:45Z",
+    "updated": "2026-11-28T06:09:48Z",
+    "authors": [
+      "Shengxiang Xu",
+      "Liang Yao",
+      "Shuyi Chen",
+      "Yishu Wang",
+      "Shimin Di",
+      "Fan Liu",
+      "Bishun Yao",
+      "Hanghui Guo",
+      "Xinyu Liu",
+      "Chengye Liang",
+      "Yuyu Luo",
+      "Min-Ling Zhang"
+    ],
+    "source": "https://arxiv.org/abs/2611.27110v2",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
+  },
+  {
     "id": "2611.26806v1",
     "title": "MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution",
     "summary": "Medical agents built on large language models (LLMs) have advanced rapidly, yet most stay fixed once deployed and do not keep using their experience to improve later attempts. As a result, the same kind of error can recur across patients. To address this, existing self-improvement methods update an agent's weights or its medical harness from its own experience, but their improving strategy stays fixed and never learns which changes actually help, which caps how much the agent can improve. Recursive self-improvement (RSI) instead improves both the agent and its improving strategy. However, achieving RSI for medical agents is challenging, because clinical workflows rarely come with a reference harness, and a change that fixes early errors may not fix the problems the agent meets later. We propose MedicalRSI, an RSI framework built on Clinical Model-Harness Co-Evolution, in which one model plays two roles. The Solver is the medical agent itself, and the Improver is its learnable improving strategy, which writes a medical harness from the agent's failures. Each harness is rewarded by its gain over acting without it, and both roles are trained together, so the Improver keeps adapting to the problems the Solver has not yet solved. On multiple benchmarks and LLM backbones, MedicalRSI outperforms existing context-level and weight-level self-improvement methods and transfers well to unseen workflows, new LLMs and new databases, a step toward medical agents that keep improving.",
@@ -296,7 +583,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.26806v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.25891v1",
@@ -313,7 +600,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.25891v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.25429v1",
@@ -331,7 +618,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.25429v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.25380v1",
@@ -345,6 +632,19 @@
     "source": "https://arxiv.org/abs/2611.25380v1",
     "review_status": "unreviewed",
     "discovered_on": "2026-11-30"
+  },
+  {
+    "id": "2611.25380v2",
+    "title": "Dual-Loop Agent Specialization: Co-Adapting Policy Weights and Harness Workspace",
+    "summary": "Domain specialization of LLM agents is often framed as a choice between updating model weights and editing the surrounding agent harness. We instead study them as complementary online loops over a shared task-level rollout pattern. The first loop is SAO RL: we engineer a real-time single-rollout, full-parameter training path for long-horizon agent traces, with turn-level SAO credit, action-token-only gradients, exact streaming over 200k contexts, fused critic/actor objectives, prompt-prefix reuse, and restart-based quantized vLLM serving. The second loop evolves the harness workspace---the system prompt, tool registry, skills, exemplars, and manifest---with Evo-Harness, which turns one-shot execution contexts into auditable workspace edits through grounded reflection. Weight updates change the model's conditional distribution; harness evolution changes the evidence, tools, and procedures supplied to that model. Neither loop is treated as a substitute for the other. In a six-instance SWE-bench Verified training study with Codev, a Claude Code-style coding agent, the SAO loop resolves all six rollouts while the harness loop resolves four, with one verifier failure and one 3{,}000-second timeout. Their mean process rewards round to the same value (0.414) but have different temporal profiles. The final Evo artifact is one system-prompt edit produced after three reflection attempts on the same six rollouts. We audit solve rates, process signals, token accounting, and streamed reasoning lengths from these completed runs, and find that reasoning lengths are not uniformly compressed. These results motivate vertical specialization as joint adaptation of policy weights and harness workspace rather than a competition between them; cross-domain, combined-configuration, and retention-gate evaluation remain future work.",
+    "published": "2026-11-19T02:20:06Z",
+    "updated": "2026-11-28T12:54:25Z",
+    "authors": [
+      "BoHao Chen"
+    ],
+    "source": "https://arxiv.org/abs/2611.25380v2",
+    "review_status": "unreviewed",
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.24924v1",
@@ -370,7 +670,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.24924v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.23219v1",
@@ -385,7 +685,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.23219v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.23068v1",
@@ -408,7 +708,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.23068v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.23067v1",
@@ -423,7 +723,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.23067v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.22299v1",
@@ -437,7 +737,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.22299v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.21847v1",
@@ -454,7 +754,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.21847v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.21373v1",
@@ -473,7 +773,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.21373v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.20584v1",
@@ -486,7 +786,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.20584v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.19933v1",
@@ -506,7 +806,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.19933v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.19230v2",
@@ -531,7 +831,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.19230v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.15885v1",
@@ -546,7 +846,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.15885v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.15700v1",
@@ -568,7 +868,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.15700v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.15006v1",
@@ -586,7 +886,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.15006v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.14949v1",
@@ -632,7 +932,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.14949v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.13713v1",
@@ -648,7 +948,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.13713v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.10748v1",
@@ -666,7 +966,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.10748v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.10439v1",
@@ -683,7 +983,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.10439v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.10382v1",
@@ -727,7 +1027,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.10382v4",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.08318v1",
@@ -752,7 +1052,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.08318v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.07624v1",
@@ -780,7 +1080,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.07624v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.07595v1",
@@ -798,7 +1098,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.07595v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.06603v1",
@@ -814,7 +1114,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.06603v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.05636v1",
@@ -837,7 +1137,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.05636v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.05313v1",
@@ -861,7 +1161,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.05313v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.04952v1",
@@ -882,7 +1182,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.04952v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.04003v1",
@@ -901,7 +1201,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.04003v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.03219v1",
@@ -916,7 +1216,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.03219v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.02797v1",
@@ -937,7 +1237,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.02797v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.01977v1",
@@ -955,7 +1255,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.01977v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.01840v1",
@@ -974,7 +1274,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.01840v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.01834v1",
@@ -1000,7 +1300,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.01834v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.01747v1",
@@ -1018,7 +1318,7 @@
     ],
     "source": "https://arxiv.org/abs/2611.01747v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2611.01415v1",
@@ -1058,7 +1358,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.41210v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.40901v1",
@@ -1080,7 +1380,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.40901v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.40758v1",
@@ -1167,7 +1467,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.38392v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.37905v1",
@@ -1252,7 +1552,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.36826v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.35616v1",
@@ -1277,7 +1577,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.35616v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.35089v1",
@@ -1294,7 +1594,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.35089v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.34938v1",
@@ -1308,7 +1608,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.34938v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.34043v1",
@@ -1324,7 +1624,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.34043v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.33684v1",
@@ -1441,7 +1741,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.33106v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.31034v1",
@@ -1482,7 +1782,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.30042v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.30017v1",
@@ -1547,7 +1847,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.28815v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.28380v1",
@@ -1571,7 +1871,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.28380v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.28282v1",
@@ -1631,7 +1931,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.27435v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.26453v2",
@@ -1768,7 +2068,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.23791v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.23599v1",
@@ -1900,7 +2200,7 @@
     ],
     "source": "https://arxiv.org/abs/2610.22466v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2610.21887v1",
@@ -3665,7 +3965,7 @@
     ],
     "source": "https://arxiv.org/abs/2609.21423v5",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2609.19759v2",
@@ -3782,7 +4082,7 @@
     ],
     "source": "https://arxiv.org/abs/2609.11911v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2609.11682v1",
@@ -4661,7 +4961,7 @@
     ],
     "source": "https://arxiv.org/abs/2608.11654v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2608.11079v1",
@@ -4974,7 +5274,7 @@
     ],
     "source": "https://arxiv.org/abs/2608.07622v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2608.06144v1",
@@ -6172,7 +6472,7 @@
     ],
     "source": "https://arxiv.org/abs/2607.05155v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2607.11913v1",
@@ -6953,7 +7253,7 @@
     ],
     "source": "https://arxiv.org/abs/2606.07603v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2605.29341v2",
@@ -7338,7 +7638,7 @@
     ],
     "source": "https://arxiv.org/abs/2604.07645v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2604.04247v1",
@@ -7464,7 +7764,7 @@
     ],
     "source": "https://arxiv.org/abs/2602.04248v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2511.06449v2",
@@ -7486,7 +7786,7 @@
     ],
     "source": "https://arxiv.org/abs/2511.06449v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "2410.13266v1",
@@ -7501,7 +7801,7 @@
     ],
     "source": "https://arxiv.org/abs/2410.13266v1",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   },
   {
     "id": "1806.03112v2",
@@ -7517,6 +7817,6 @@
     ],
     "source": "https://arxiv.org/abs/1806.03112v2",
     "review_status": "unreviewed",
-    "discovered_on": "2026-11-30"
+    "discovered_on": "2026-12-07"
   }
 ]
